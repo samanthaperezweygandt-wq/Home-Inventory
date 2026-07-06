@@ -1,0 +1,7 @@
+Square Feet: 1800
+Address: 456 Oak Avenue
+City: Boulder
+State: CO
+Zip Code: 80301
+Model Name: Summit
+Sale Status: Under Contract
